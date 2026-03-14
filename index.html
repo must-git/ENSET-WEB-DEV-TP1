@@ -42,7 +42,6 @@
         line-height: 1.7;
       }
 
-      /* ── HEADER ── */
       header {
         position: relative;
         min-height: 100vh;
@@ -72,21 +71,6 @@
           );
         opacity: 0.35;
         pointer-events: none;
-      }
-
-      header::after {
-        content: "MA";
-        position: absolute;
-        right: 6vw;
-        bottom: -2rem;
-        font-family: "Playfair Display", serif;
-        font-size: clamp(12rem, 25vw, 22rem);
-        font-weight: 900;
-        color: transparent;
-        -webkit-text-stroke: 2px var(--border);
-        pointer-events: none;
-        line-height: 1;
-        user-select: none;
       }
 
       .header-eyebrow {
@@ -141,7 +125,6 @@
         background: var(--accent);
       }
 
-      /* ── NAV ── */
       nav {
         position: sticky;
         top: 0;
@@ -178,7 +161,6 @@
         letter-spacing: 0;
       }
 
-      /* ── MAIN ── */
       main {
         padding: 0 8vw;
       }
@@ -224,7 +206,6 @@
         margin-bottom: 1rem;
       }
 
-      /* ── À PROPOS ── */
       .about-grid {
         display: grid;
         grid-template-columns: 280px 1fr;
@@ -283,7 +264,6 @@
         font-weight: 500;
       }
 
-      /* ── COMPÉTENCES ── */
       .skills-columns {
         display: grid;
         grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
@@ -360,7 +340,6 @@
         letter-spacing: 0.05em;
       }
 
-      /* ── TABLEAU ── */
       .table-wrapper {
         overflow-x: auto;
       }
@@ -429,7 +408,6 @@
         color: #c84b31;
       }
 
-      /* ── RÉSEAUX ── */
       .social-grid {
         display: grid;
         grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
@@ -486,7 +464,6 @@
         font-size: 0.95rem;
       }
 
-      /* ── FOOTER ── */
       footer {
         padding: 3rem 8vw;
         border-top: 2px solid var(--ink);
@@ -508,7 +485,6 @@
         color: var(--ink);
       }
 
-      /* ── ANIMATIONS ── */
       @keyframes fadeUp {
         from {
           opacity: 0;
@@ -530,7 +506,6 @@
         animation: fadeUp 0.9s 0.3s ease both;
       }
 
-      /* ── RESPONSIVE ── */
       @media (max-width: 760px) {
         .about-grid {
           grid-template-columns: 1fr;
@@ -538,15 +513,10 @@
         .photo-wrapper {
           max-width: 220px;
         }
-        header::after {
-          font-size: 40vw;
-          right: -2vw;
-        }
       }
     </style>
   </head>
   <body>
-    <!-- ══════════════════════════════════════ HEADER -->
     <header>
       <p class="header-eyebrow">Développeur Web &amp; Ingénieur Logiciel</p>
       <h1>Mustapha<br /><span>Achahrour</span></h1>
@@ -557,7 +527,6 @@
       <a class="scroll-hint" href="#apropos">Découvrir</a>
     </header>
 
-    <!-- ══════════════════════════════════════ NAVIGATION -->
     <nav aria-label="Navigation principale">
       <a href="#" class="nav-brand">MA</a>
       <a href="#apropos">À propos</a>
@@ -566,9 +535,7 @@
       <a href="#contact">Contact</a>
     </nav>
 
-    <!-- ══════════════════════════════════════ MAIN -->
     <main>
-      <!-- ── Section À propos ── -->
       <section id="apropos" aria-labelledby="titre-apropos">
         <p class="section-label">01 — Qui suis-je ?</p>
         <h2 id="titre-apropos">À propos de moi</h2>
@@ -604,7 +571,6 @@
         </div>
       </section>
 
-      <!-- ── Section Compétences ── -->
       <section id="competences" aria-labelledby="titre-competences">
         <p class="section-label">02 — Savoir-faire</p>
         <h2 id="titre-competences">Compétences</h2>
@@ -676,7 +642,6 @@
         </div>
       </section>
 
-      <!-- ── Section Formations / Expériences ── -->
       <section id="parcours" aria-labelledby="titre-parcours">
         <p class="section-label">03 — Historique</p>
         <h2 id="titre-parcours">Formations &amp; Expériences</h2>
@@ -749,7 +714,6 @@
         </div>
       </section>
 
-      <!-- ── Section Contact / Réseaux sociaux ── -->
       <section id="contact" aria-labelledby="titre-contact">
         <p class="section-label">04 — Me retrouver</p>
         <h2 id="titre-contact">Réseaux &amp; Contact</h2>
@@ -830,7 +794,6 @@
       </section>
     </main>
 
-    <!-- ══════════════════════════════════════ FOOTER -->
     <footer>
       <p>
         &copy; 2026 — <strong>Mustapha Achahrour</strong>. Tous droits réservés.
